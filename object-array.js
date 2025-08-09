@@ -8,4 +8,14 @@ const employees = [
     }
 
 ];
-console.log(employees[1].salary);
+// console.log(employees[1].salary);
+// for (const employee of employees){
+//     console.log(employee.salary,  employee.designation);
+    
+// }
+for (const emp of employees){
+    const person = emp;
+    const personInfo = person.name + '| ' + ' type' + ' ' +  person.salary
+    console.log(personInfo);
+    
+}
